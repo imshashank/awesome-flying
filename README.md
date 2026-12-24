@@ -91,6 +91,7 @@
 ## Simulator
 - [openScope](http://www.openscope.io) - openScope Air Traffic Control Simulator ([Source Code](https://github.com/openscope/openscope))
 - [flight-indicators](https://github.com/Ponjimon/react-flight-indicators)
+- [Ikar](https://ikar.xtrslab.com/) - Free browser flight simulator covering the whole Earth, with live air traffic you can take over.
 
 ## APIs
 - [AirportDB](https://airportdb.io) - This is a JSON database that contains about 60k airports with their runways, communication frequencies, navaids, countries, and regions information.
